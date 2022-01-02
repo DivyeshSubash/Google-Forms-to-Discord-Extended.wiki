@@ -1,1 +1,1 @@
-For more Help please create a Pull Request
+For more Help please create a Request on Issues Tab
